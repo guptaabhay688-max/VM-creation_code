@@ -1,0 +1,1 @@
+variable "newvm_machine" {}
